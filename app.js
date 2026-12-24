@@ -56,7 +56,7 @@ if(!rooms[room])room=0;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(s));$('saveStatus').textContent='● 자동 저장'}catch{$('saveStatus').textContent='저장 불가'}}
 const activeBank=()=>P; const journalBank=()=>P;const available=()=>P.filter(p=>!p.custom&&!s.solved.includes(p.id));
 const byId=id=>P.find(p=>p.id===Number(id));const displayId=p=>String(P.indexOf(p)+1);
-const sheet=r=>'url(assets/'+(r.art?r.art.file:r.sheet+'-simple.png')+')';
+const sheet=r=>'url(./'+(r.art?r.art.file:r.sheet+'-simple.png')+')';
 const scenePos=r=>r.art?'center':pos(r.tile);
 const sceneSize=r=>r.art?'100% 100%':'200% 300%';
 function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
